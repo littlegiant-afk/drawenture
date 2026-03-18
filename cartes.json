@@ -1,0 +1,48 @@
+[
+    {
+      "nom": "Le rat",
+      "description": "Rat.",
+      "image": "images/rat.png"
+    },
+    {
+      "nom": "Le cuisinier",
+      "description": "Le cuisinier",
+      "image": "images/cuisinier.png"
+    },
+    {
+      "nom": "Le juge",
+      "description": "Le juge",
+      "image": "images/juge.png"
+    },
+    {
+      "nom": "Le voleur",
+      "description": "Le voleur",
+      "image": "images/voleur.png"
+    },
+    {
+      "nom": "La femme de ménage",
+      "description": "La femme de ménage",
+      "image": "images/femme_menage.png"
+    },
+    {
+      "nom": "Pioche +3",
+      "description": "Pioche +3",
+      "image": "images/pioche3.png"
+    },
+    {
+      "nom": "C'est l'heure du défi",
+      "description": "C'est l'heure du défi",
+      "image": "images/defieur.png"
+    },
+    {
+        "nom": "Joker",
+        "description": "Joker",
+        "image": "images/balatro.png"
+      },
+      {
+          "nom": "Roi",
+          "description": "Roi",
+          "image": "images/roi_coeur.png"
+        }
+  ]
+  
